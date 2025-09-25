@@ -1,0 +1,407 @@
+[
+    {
+        "file_path": "temp/dummy-aadhaar.png",
+        "pii_class": "Aadhaar Card",
+        "score": 33,
+        "country_of_origin": "India",
+        "faces": 1,
+        "identifiers": [
+            "3977 8800 0234",
+            "200729490679"
+        ],
+        "emails": [
+            "help@udei.govin",
+            "help@uidal.gov.in"
+        ],
+        "phone_numbers": [
+            "800 100 1007",
+            "2007294906",
+            "800 180 1947"
+        ],
+        "addresses": [
+            "Sina",
+            "Asians",
+            "Children",
+            "Chikiten",
+            "Groutone",
+            "Keentity"
+        ]
+    },
+    {
+        "file_path": "temp/dummy-passport-britain.jpg",
+        "pii_class": "British Passport",
+        "score": 22,
+        "country_of_origin": "United Kingdom",
+        "faces": 1,
+        "identifiers": [
+            "ccdcddcdc",
+            "1063M0004",
+            "023477812",
+            "cceedddcc",
+            "Quehrorie"
+        ],
+        "emails": [],
+        "phone_numbers": [],
+        "addresses": [
+            "Northern",
+            "Northern Ireland"
+        ]
+    },
+    {
+        "file_path": "temp/WhatsApp Image 2025-03-21 at 10.28.04_919b74b6.jpg",
+        "pii_class": "Aadhaar Card",
+        "score": 204,
+        "country_of_origin": "India",
+        "faces": 1,
+        "identifiers": [
+            "5452 1019 2971",
+            "9141 0329 7485"
+        ],
+        "emails": [
+            "help@uidai.gov.in"
+        ],
+        "phone_numbers": [
+            "9176490742",
+            "2170372025"
+        ],
+        "addresses": [
+            "",
+            "Chennai",
+            "Caisse",
+            "Aadhaar",
+            "Unique",
+            "Budsay",
+            "Buda",
+            "India",
+            "Aadhaer",
+            "Munids",
+            "Vertes"
+        ]
+    },
+    {
+        "file_path": "temp/WhatsApp Image 2025-03-21 at 10.28.04_919b74b6.jpg",
+        "pii_class": "Aadhaar Card",
+        "score": 204,
+        "country_of_origin": "India",
+        "faces": 1,
+        "identifiers": [
+            "5452 1019 2971",
+            "9141 0329 7485"
+        ],
+        "emails": [
+            "help@uidai.gov.in"
+        ],
+        "phone_numbers": [
+            "9176490742",
+            "2170372025"
+        ],
+        "addresses": [
+            "",
+            "Chennai",
+            "Caisse",
+            "Aadhaar",
+            "Unique",
+            "Budsay",
+            "Buda",
+            "India",
+            "Aadhaer",
+            "Munids",
+            "Vertes"
+        ]
+    },
+    {
+        "file_path": "temp/Rajeeth PAN.jpg",
+        "pii_class": "Permanent Account Number",
+        "score": 61,
+        "country_of_origin": "India",
+        "faces": 1,
+        "identifiers": [
+            "GVXPR0947H"
+        ],
+        "emails": [],
+        "phone_numbers": [],
+        "addresses": [
+            "",
+            "INDIA"
+        ]
+    },
+    {
+        "file_path": "temp/WhatsApp Image 2025-03-21 at 10.28.04_919b74b6.jpg",
+        "pii_class": "Aadhaar Card",
+        "score": 204,
+        "country_of_origin": "India",
+        "faces": 1,
+        "identifiers": [
+            "9141 0329 7485",
+            "5452 1019 2971"
+        ],
+        "emails": [
+            "help@uidai.gov.in"
+        ],
+        "phone_numbers": [
+            "9176490742",
+            "2170372025"
+        ],
+        "addresses": [
+            "",
+            "Munids",
+            "Unique",
+            "India",
+            "Caisse",
+            "Buda",
+            "Aadhaar",
+            "Chennai",
+            "Budsay",
+            "Vertes",
+            "Aadhaer"
+        ]
+    },
+    {
+        "file_path": "temp/dummy-aadhaar.png",
+        "pii_class": "Aadhaar Card",
+        "score": 33,
+        "country_of_origin": "India",
+        "faces": 1,
+        "identifiers": [
+            "3977 8800 0234",
+            "200729490679"
+        ],
+        "emails": [
+            "help@uidal.gov.in",
+            "help@udei.govin"
+        ],
+        "phone_numbers": [
+            "2007294906",
+            "800 180 1947",
+            "800 100 1007"
+        ],
+        "addresses": [
+            "Groutone",
+            "Chikiten",
+            "Sina",
+            "Asians",
+            "Children",
+            "Keentity"
+        ]
+    },
+    {
+        "file_path": "temp/dummy-aadhaar.png",
+        "pii_class": "Aadhaar Card",
+        "score": 33,
+        "country_of_origin": "India",
+        "faces": 1,
+        "identifiers": [
+            "3977 8800 0234",
+            "200729490679"
+        ],
+        "emails": [
+            "help@uidal.gov.in",
+            "help@udei.govin"
+        ],
+        "phone_numbers": [
+            "2007294906",
+            "800 180 1947",
+            "800 100 1007"
+        ],
+        "addresses": [
+            "Groutone",
+            "Sina",
+            "Asians",
+            "Keentity",
+            "Children",
+            "Chikiten"
+        ]
+    },
+    {
+        "file_path": "temp/dummy-aadhaar.png",
+        "pii_class": "Aadhaar Card",
+        "score": 33,
+        "country_of_origin": "India",
+        "faces": 1,
+        "identifiers": [
+            "3977 8800 0234",
+            "200729490679"
+        ],
+        "emails": [
+            "help@uidal.gov.in",
+            "help@udei.govin"
+        ],
+        "phone_numbers": [
+            "2007294906",
+            "800 180 1947",
+            "800 100 1007"
+        ],
+        "addresses": [
+            "Groutone",
+            "Sina",
+            "Asians",
+            "Keentity",
+            "Children",
+            "Chikiten"
+        ]
+    },
+    {
+        "file_path": "1-MB-Test.docx",
+        "pii_class": "Permanent Resident Card",
+        "score": 6,
+        "country_of_origin": "Canada",
+        "faces": 0,
+        "identifiers": [
+            "4916-4811-5814",
+            "5370-4638-8881",
+            "4929-3813-3266",
+            "5299-1561-5689",
+            "4539-5385-7425",
+            "5293-8502-0071",
+            "5548-0246-6336",
+            "4916-4034-9269"
+        ],
+        "emails": [],
+        "phone_numbers": [],
+        "addresses": []
+    },
+    {
+        "file_path": "dummy-pii\\dummy-aadhaar.png",
+        "pii_class": "Aadhaar Card",
+        "score": 33,
+        "country_of_origin": "India",
+        "faces": 1,
+        "identifiers": [
+            "3977 8800 0234",
+            "200729490679"
+        ],
+        "emails": [
+            "help@udei.govin",
+            "help@uidal.gov.in"
+        ],
+        "phone_numbers": [
+            "2007294906",
+            "800 180 1947",
+            "800 100 1007"
+        ],
+        "addresses": [
+            "Children",
+            "Asians",
+            "Chikiten",
+            "Keentity",
+            "Sina",
+            "Groutone"
+        ]
+    },
+    {
+        "file_path": "1-MB-Test.docx",
+        "pii_class": "Permanent Resident Card",
+        "score": 6,
+        "country_of_origin": "Canada",
+        "faces": 0,
+        "identifiers": [
+            "4916-4811-5814",
+            "4929-3813-3266",
+            "4539-5385-7425",
+            "5370-4638-8881",
+            "5299-1561-5689",
+            "4916-4034-9269",
+            "5293-8502-0071",
+            "5548-0246-6336"
+        ],
+        "emails": [],
+        "phone_numbers": [],
+        "addresses": []
+    },
+    {
+        "file_path": "1-MB-Test.docx",
+        "pii_class": "Permanent Resident Card",
+        "score": 6,
+        "country_of_origin": "Canada",
+        "faces": 0,
+        "identifiers": [
+            "4916-4811-5814",
+            "5293-8502-0071",
+            "5548-0246-6336",
+            "5299-1561-5689",
+            "5370-4638-8881",
+            "4539-5385-7425",
+            "4929-3813-3266",
+            "4916-4034-9269"
+        ],
+        "emails": [],
+        "phone_numbers": [],
+        "addresses": []
+    },
+    {
+        "file_path": "dummy-aadhaar.png",
+        "pii_class": "Aadhaar Card",
+        "score": 33,
+        "country_of_origin": "India",
+        "faces": 1,
+        "identifiers": [
+            "200729490679",
+            "3977 8800 0234"
+        ],
+        "emails": [
+            "help@udei.govin",
+            "help@uidal.gov.in"
+        ],
+        "phone_numbers": [
+            "800 100 1007",
+            "800 180 1947",
+            "2007294906"
+        ],
+        "addresses": [
+            "Asians",
+            "Sina",
+            "Chikiten",
+            "Groutone",
+            "Keentity",
+            "Children"
+        ]
+    },
+    {
+        "file_path": "dummy-aadhaar.png",
+        "pii_class": "Aadhaar Card",
+        "score": 33,
+        "country_of_origin": "India",
+        "faces": 1,
+        "identifiers": [
+            "200729490679",
+            "3977 8800 0234"
+        ],
+        "emails": [
+            "help@udei.govin",
+            "help@uidal.gov.in"
+        ],
+        "phone_numbers": [
+            "800 100 1007",
+            "800 180 1947",
+            "2007294906"
+        ],
+        "addresses": [
+            "Chikiten",
+            "Sina",
+            "Groutone",
+            "Keentity",
+            "Asians",
+            "Children"
+        ]
+    },
+    {
+        "file_path": "1-MB-Test.docx",
+        "pii_class": "Permanent Resident Card",
+        "score": 6,
+        "country_of_origin": "Canada",
+        "faces": 0,
+        "identifiers": [
+            "5299-1561-5689",
+            "5548-0246-6336",
+            "5370-4638-8881",
+            "4916-4811-5814",
+            "5293-8502-0071",
+            "4929-3813-3266",
+            "4539-5385-7425",
+            "4916-4034-9269"
+        ],
+        "emails": [],
+        "phone_numbers": [],
+        "addresses": []
+    }
+]
